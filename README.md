@@ -39,6 +39,9 @@ I'm a **3rd-year BCA student** at **Asansol Engineering College** (Year 1 CGPA *
 <br/>
 <a href="https://github.com/KK-Dev0/Stuck_Doctor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stuckdoctor-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/stuckdoctor-light.svg"/><img src="assets/stuckdoctor-light.svg" width="49%" alt="Stuck Doctor"/></picture></a>
 <a href="https://github.com/KK-Dev0/TaskFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/taskflow-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/taskflow-light.svg"/><img src="assets/taskflow-light.svg" width="49%" alt="TaskFlow"/></picture></a>
+<br/>
+<a href="https://github.com/KK-Dev0/Snackers-Pit-Stop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/snackerspitstop-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/snackerspitstop-light.svg"/><img src="assets/snackerspitstop-light.svg" width="49%" alt="Snackers Pit Stop"/></picture></a>
+<a href="https://github.com/KK-Dev0/Predictive-Student-Risk-Management-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/riskdashboard-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/riskdashboard-light.svg"/><img src="assets/riskdashboard-light.svg" width="49%" alt="Predictive Student Risk Management System"/></picture></a>
 
 <sub>Click a card to open the repo · Live demos are on my portfolio (see the badges above)</sub>
 
